@@ -321,6 +321,20 @@
       "targets": "openjade",
       "type": "mod",
       "version": "1.2"
+    },
+    {
+      "author": "Simulatte",
+      "description": "Makes the T2T camera behave closer to the WW camera setup",
+      "file": "WWStyleCamera-1.0.jtmod",
+      "game": "T2T",
+      "id": "ww-style-camera",
+      "image": "images/ww-style-camera.png",
+      "name": "WW style camera",
+      "sha256": "f30b60435e4e618fe90565479db507eb6fed5f67b857c363ab3b249b0d5a873d",
+      "size": 28178,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "1.0"
     }
   ],
   "schema_version": 1
