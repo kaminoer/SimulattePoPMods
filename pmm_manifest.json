@@ -339,16 +339,16 @@
     {
       "author": "Simulatte",
       "description": "Adds the XBOX bonus DLC maps: Waterfront Tower and Grotto of Trials (OpenJade version)",
-      "file": "Xbox DLC maps (Waterfront + Grotto) v1.1_OPENJADE.jtmod",
+      "file": "Xbox DLC maps (Waterfront + Grotto) v1.2_OPENJADE.jtmod",
       "game": "WW",
       "id": "xbox-dlc-maps-waterfront-tower-grotto-of-trials-openjade",
       "image": "images/xbox-dlc-maps-waterfront-tower-grotto-of-trials-openjade.png",
       "name": "Xbox DLC maps (Waterfront Tower + Grotto of Trials) [OpenJade]",
-      "sha256": "6b6d2626a6abffd112d6ab7002d95c670db48e55c969f9591e42ad42470fe6c2",
-      "size": 25606904,
+      "sha256": "9a942082ec7a243c795097b31a38a2bdda277cb56a8545b3dc02662d00df8418",
+      "size": 25609997,
       "targets": "openjade",
       "type": "mod",
-      "version": "1.1"
+      "version": "1.2"
     }
   ],
   "schema_version": 1
