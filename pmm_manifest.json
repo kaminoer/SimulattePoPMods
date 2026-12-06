@@ -114,31 +114,31 @@
     },
     {
       "author": "Simulatte, dekamaru",
-      "description": "Fixes the Prince being offset to the side of the enemy during the weapon steal finisher. Relocates the problematic springboard in the Tower to make the Prince's jump reach the dagger plate. Fixes flickering fire/smoke FX, disappearing objects, floating debris, and the backdrop plane being drawn over FX, and black lines on the backdrop in the intro areas. Fixes alpha for the fence on the roof. Stops the lingering strangling sound after the Dark Prince fails a speed kill.",
+      "description": "Fixes the Prince being offset to the side of the enemy during the weapon steal finisher. Relocates the problematic springboard in the Tower to make the Prince's jump reach the dagger plate. Fixes flickering fire/smoke FX, disappearing objects, floating debris, and the backdrop plane being drawn over FX, and black lines on the backdrop in the intro areas. Fixes alpha for the fence on the roof. Stops the lingering strangling sound after the Dark Prince fails a speed kill. Fixes the rewind's closing boom being cut off when the rewind ends.",
       "file": "The Two Thrones Essential Fixes.jtmod",
       "game": "T2T",
       "id": "the-two-thrones-essential-fixes",
       "image": "images/the-two-thrones-essential-fixes.png",
       "name": "The Two Thrones Essential Fixes",
-      "sha256": "232232b4117cdc57b13d8cadb7ac830405acf540f9c1a092391a7d750edd65b6",
-      "size": 117996,
+      "sha256": "4ea7b71a49fd3ae81cf86ddc7d7177ba0e399c6f41aaa75f76291e40cbb3e351",
+      "size": 100677,
       "targets": "openjade",
       "type": "fix",
-      "version": "2.3"
+      "version": "2.6"
     },
     {
       "author": "Simulatte",
-      "description": "Fixes the missing audio in the \"A helping hand\" hourglass chamber cutscene and crowmaster's crow flight animation. Replaces the broken skybox in the library. Restores Prince's teeth to how they looked in the demo. Fixes prison levers backface culling.",
+      "description": "Fixes the missing audio in the \"A helping hand\" hourglass chamber cutscene and crowmaster's crow flight animation. Replaces the broken skybox in the library. Restores Prince's teeth to how they looked in the demo. Fixes prison levers backface culling. Fixes unloaded area in a cutscene in the first room in the past",
       "file": "Warrior Within Essential Fixes.jtmod",
       "game": "WW",
       "id": "warrior-within-essential-fixes",
       "image": "images/warrior-within-essential-fixes.png",
       "name": "Warrior Within Essential Fixes",
-      "sha256": "b820bfef24870905d9bf84b654028fad2afd266fe7713223bd78837aa2d54f78",
-      "size": 86940,
+      "sha256": "0d3faf5e7f22fe0827ac3c2fe74fc4a55f6a4f9b9086976dab1bfbe7513602f8",
+      "size": 71310,
       "targets": "openjade",
       "type": "fix",
-      "version": "1.1"
+      "version": "1.2"
     },
     {
       "author": "Simulatte",
@@ -274,11 +274,11 @@
       "id": "sands-of-time-essential-fixes",
       "image": "images/sands-of-time-essential-fixes.png",
       "name": "Sands of Time Essential Fixes",
-      "sha256": "61d5f035427533d5d4889b2d1cd07de3828d4f1df47ac3ef65cd7f7688ae62ff",
-      "size": 40025,
+      "sha256": "a5cae895915c167eda207ecee4a15323948714b7453c486677c7095d679d01c8",
+      "size": 25698,
       "targets": "openjade",
       "type": "fix",
-      "version": "1.0"
+      "version": "1.1"
     },
     {
       "author": "Simulatte",
