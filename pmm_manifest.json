@@ -128,17 +128,17 @@
     },
     {
       "author": "Simulatte",
-      "description": "Fixes the missing audio in the \"A helping hand\" hourglass chamber cutscene and crowmaster's crow flight animation. Replaces the broken skybox in the library. Restores Prince's teeth to how they looked in the demo. Fixes prison levers backface culling. Fixes unloaded area in a cutscene in the first room in the past",
+      "description": "Fixes the missing audio in the \"A helping hand\" hourglass chamber cutscene and crowmaster's crow flight animation. Replaces the broken skybox in the library. Restores Prince's teeth to how they looked in the demo. Fixes prison levers backface culling. Fixes the issue of cutting music in the Catacombs with the full audio, taken straight from PS2. Fixes unloaded area in a cutscene in the first room in the past",
       "file": "Warrior Within Essential Fixes.jtmod",
       "game": "WW",
       "id": "warrior-within-essential-fixes",
       "image": "images/warrior-within-essential-fixes.png",
       "name": "Warrior Within Essential Fixes",
-      "sha256": "0d3faf5e7f22fe0827ac3c2fe74fc4a55f6a4f9b9086976dab1bfbe7513602f8",
-      "size": 71310,
+      "sha256": "926f9baa15a3509b441117ba5d73a195e22a3626c019b90fde2eb417e99e7b1f",
+      "size": 3831324,
       "targets": "openjade",
       "type": "fix",
-      "version": "1.2"
+      "version": "1.3"
     },
     {
       "author": "Simulatte",
