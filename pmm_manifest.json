@@ -349,6 +349,34 @@
       "targets": "openjade",
       "type": "mod",
       "version": "1.2"
+    },
+    {
+      "author": "Simulatte",
+      "description": "Makes the secondary weapons unbreakable.",
+      "file": "unbreakable_weapons_T2T.jtmod",
+      "game": "T2T",
+      "id": "unbreakable-weapons",
+      "image": "images/unbreakable-weapons.png",
+      "name": "Unbreakable Weapons",
+      "sha256": "f6fdfcc5862a42ee5e9f12e24c1d579bc26bdb88c6274413f4a5a9f6a8d9872c",
+      "size": 46948,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "1.0"
+    },
+    {
+      "author": "Simulatte",
+      "description": "Makes the secondary weapons unbreakable.",
+      "file": "unbreakable_weapons_WW.jtmod",
+      "game": "WW",
+      "id": "unbreakable-weapons-2",
+      "image": "images/unbreakable-weapons-2.png",
+      "name": "Unbreakable Weapons",
+      "sha256": "3364fc4d7a55620df283466735d2858d3b49f986c8e35630947833a087d5ea2c",
+      "size": 48729,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "1.0"
     }
   ],
   "schema_version": 1
